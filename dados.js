@@ -6,7 +6,7 @@ const BETA = {
   telefone: "(67) 99812-3793",      // fonte: Solutudo, confirmar
   whatsapp: "5567998123793",        // confirmar se este número tem WhatsApp
   endereco: "Rua Bernardo Antônio Leite, 601, Colinos, Três Lagoas, MS", // confirmar bairro
-  instagram: "",                    // ex.: "https://www.instagram.com/..."
+  instagram: "https://www.instagram.com/betacursinho/",
   facebook: "https://www.facebook.com/cursinhobeta/",
   metodologia: [], // { nome: "", texto: "" }  ex.: plantão, simulados, redação
   depoimentos: [], // { nome: "", texto: "" }  só frases reais, com autorização
